@@ -8,6 +8,13 @@ and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 This changelog is generated automatically based on [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
+## [1.3.0](https://github.com/GoogleCloudPlatform/terraform-google-cloud-spanner/compare/v1.2.1...v1.3.0) (2026-12-07)
+
+
+### Features
+
+* **deps:** Update Terraform Google Provider to v8 ([#112](https://github.com/GoogleCloudPlatform/terraform-google-cloud-spanner/issues/112)) ([216a8ee](https://github.com/GoogleCloudPlatform/terraform-google-cloud-spanner/commit/216a8ee96cec33fe7abfdabf4ac9084624157a81))
+
 ## [1.2.1](https://github.com/GoogleCloudPlatform/terraform-google-cloud-spanner/compare/v1.2.0...v1.2.1) (2025-09-30)
 
 
